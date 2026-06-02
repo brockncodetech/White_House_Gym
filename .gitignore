@@ -1,0 +1,17 @@
+# Environment / Credentials
+.env
+
+# User uploads & Dynamic assets
+uploads/*
+!uploads/.gitkeep
+
+# Logs & Temporary files
+*.log
+tmp/
+temp/
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
